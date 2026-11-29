@@ -1,4 +1,4 @@
-# Missouri City Car Detailing
+# Missouri City Mobile Car Detailing
 
 > Appointment-based mobile car detailing in Missouri City, Texas.
 
@@ -8,7 +8,7 @@
 - [Local service information](https://missouricitycardetailing.shop/#local-detailing): How mobile detailing works in Missouri City.
 
 ## Verified business facts
-- Business name: Missouri City Car Detailing
+- Business name: Missouri City Mobile Car Detailing
 - Primary service area: Missouri City, Texas
 - Telephone: +1 832-786-5421
 - Service: Appointment-based mobile car detailing
