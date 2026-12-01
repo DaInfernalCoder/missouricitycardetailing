@@ -1,14 +1,20 @@
 {
   "config": {
-    "cleanUrls": true,
-    "trailingSlash": false,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -17,6 +23,10 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
           }
         ]
       },
@@ -25,7 +35,7 @@
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "public, max-age=31536000, immutable"
+            "value": "public, max-age=86400"
           }
         ]
       }
@@ -62,32 +72,64 @@
     }
   ],
   "files": [
+    "/404.html",
+    "/a7d41c0e92b35f68b1e04c7d3a9f5e21.txt",
     "/about/index.html",
-    "/assets/clean-interior.jpg",
-    "/assets/dashboard-detail.jpg",
+    "/assets/car-covered-in-foam-hand-wash-sm.webp",
+    "/assets/car-covered-in-foam-hand-wash.webp",
+    "/assets/clean-car-interior-seats-and-dashboard-sm.webp",
+    "/assets/clean-car-interior-seats-and-dashboard.webp",
+    "/assets/detailer-machine-polishing-grey-sedan-roof-sm.webp",
+    "/assets/detailer-machine-polishing-grey-sedan-roof.webp",
+    "/assets/detailer-polishing-door-panel-motion-sm.webp",
+    "/assets/detailer-polishing-door-panel-motion.webp",
+    "/assets/detailer-polishing-near-side-mirror-sm.webp",
+    "/assets/detailer-polishing-near-side-mirror.webp",
     "/assets/favicon.svg",
-    "/assets/fonts/archivo-black.ttf",
-    "/assets/fonts/ibm-plex-mono-500.ttf",
-    "/assets/fonts/ibm-plex-mono-600.ttf",
-    "/assets/fonts/manrope-400.ttf",
-    "/assets/fonts/manrope-500.ttf",
-    "/assets/fonts/manrope-600.ttf",
-    "/assets/fonts/manrope-700.ttf",
-    "/assets/hero-foam-car.jpg",
-    "/assets/interior-finish.jpg",
     "/assets/logo.svg",
-    "/assets/polish-closeup.jpg",
-    "/assets/polishing-work.jpg",
-    "/assets/wheel-detail.jpg",
-    "/assets/wheel-suds.jpg",
+    "/assets/orbital-buffer-sedan-trunk-lid-sm.webp",
+    "/assets/orbital-buffer-sedan-trunk-lid.webp",
+    "/assets/polisher-on-grey-car-pillar-garage-sm.webp",
+    "/assets/polisher-on-grey-car-pillar-garage.webp",
+    "/assets/polishing-pad-beside-red-tail-lamp-sm.webp",
+    "/assets/polishing-pad-beside-red-tail-lamp.webp",
+    "/assets/two-handed-polish-rear-quarter-panel-sm.webp",
+    "/assets/two-handed-polish-rear-quarter-panel.webp",
+    "/assets/white-glove-polisher-grey-door-panel-sm.webp",
+    "/assets/white-glove-polisher-grey-door-panel.webp",
+    "/blog/first-mobile-detail-missouri-city/index.html",
+    "/blog/humid-gulf-coast-car-interior-care/index.html",
+    "/blog/index.html",
+    "/blog/oak-season-paint-quail-valley/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
-    "/portfolio-components.css",
-    "/portfolio-components.js",
+    "/locations/fresno-tx/exterior-car-detailing-fresno/index.html",
+    "/locations/fresno-tx/headlight-restoration-fresno/index.html",
+    "/locations/fresno-tx/index.html",
+    "/locations/fresno-tx/interior-car-detailing-fresno/index.html",
+    "/locations/fresno-tx/mobile-car-wash-fresno/index.html",
+    "/locations/index.html",
+    "/locations/lake-olympia-tx/exterior-car-detailing-lake-olympia/index.html",
+    "/locations/lake-olympia-tx/headlight-restoration-lake-olympia/index.html",
+    "/locations/lake-olympia-tx/index.html",
+    "/locations/lake-olympia-tx/interior-car-detailing-lake-olympia/index.html",
+    "/locations/lake-olympia-tx/mobile-car-wash-lake-olympia/index.html",
+    "/locations/quail-valley-tx/exterior-car-detailing-quail-valley/index.html",
+    "/locations/quail-valley-tx/headlight-restoration-quail-valley/index.html",
+    "/locations/quail-valley-tx/index.html",
+    "/locations/quail-valley-tx/interior-car-detailing-quail-valley/index.html",
+    "/locations/quail-valley-tx/mobile-car-wash-quail-valley/index.html",
+    "/locations/sienna-tx/exterior-car-detailing-sienna/index.html",
+    "/locations/sienna-tx/headlight-restoration-sienna/index.html",
+    "/locations/sienna-tx/index.html",
+    "/locations/sienna-tx/interior-car-detailing-sienna/index.html",
+    "/locations/sienna-tx/mobile-car-wash-sienna/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
